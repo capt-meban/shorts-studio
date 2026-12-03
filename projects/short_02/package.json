@@ -1,0 +1,51 @@
+{
+  "diagnosis": "- Viewers drop off when openings start with dates or places instead of immediate danger.\n- First-day performance dictates overall reach; high-retention action keeps viewers engaged past the 3-second mark.\n- Low likes and zero shares indicate endings lack compelling prompts for engagement.\n- Shifting from pure battles to survival scenarios diversifies content while maintaining tension.",
+  "hook_banner_text": "THE SKY TURNS BLACK",
+  "first_line": "The sky turns black and the ground shakes.",
+  "choice_options": [
+    "RUN",
+    "HIDE"
+  ],
+  "script_beats": [
+    {
+      "beat": 1,
+      "narration": "The sky turns black and the ground shakes. It is 79 AD in Pompeii, Italy. Thick volcanic ash fills the air, burning your eyes and throat."
+    },
+    {
+      "beat": 2,
+      "narration": "You clutch a rough pumice stone for balance as panic erupts all around you. Citizens scream and sprint blindly through the darkening streets."
+    },
+    {
+      "beat": 3,
+      "narration": "Glowing hot debris crashes down from above, setting wooden roofs ablaze. Every second counts as toxic fumes choke the narrow alleys."
+    },
+    {
+      "beat": 4,
+      "narration": "Your only chance is to make a split-second decision before the avalanche buries you alive. Will you escape into the storm or seek shelter indoors? Comment RUN or HIDE."
+    }
+  ],
+  "video_prompts": [
+    "Use the uploaded image as the reference for the main character, keeping his exact face, features, modern navy-blue hooded jacket with gold lines and gold arch symbol on the sleeve, dark modern trousers, and modern sneakers. Vertical 9:16 video, 10 seconds.\nCHARACTER: A young man in his early 20s, short black hair, light brown skin, clean-shaven, athletic build, wearing his modern outfit with a thick woolen toga drape over one shoulder and holding a grey pumice stone.\nSOLDIERS / CROWD: Roman citizens panicking and coughing in the dusty haze, dropping baskets as they run past.\nSTYLE & SETTING: Dramatic cinematic lighting, 79 AD Pompeii, Italy, thick gray ash falling through the air, dark ominous sky, gritty textures, 9:16 vertical.\nSCENE: Start with a medium shot showing the character gripping the rough pumice stone tightly in his hand while ash falls. Cut to a wide shot of panicked citizens rushing down a narrow stone street. Cut to a close-up on the dark, sulfurous sky erupting in the background. End with: No text, no subtitles, no watermark.",
+    "Use the uploaded image as the reference for the main character, keeping his exact face, features, modern navy-blue hooded jacket with gold lines and gold arch symbol on the sleeve, dark modern trousers, and modern sneakers. Vertical 9:16 video, 10 seconds.\nCHARACTER: A young man in his early 20s, short black hair, light brown skin, clean-shaven, athletic build, wearing his modern outfit with a dusty woolen toga drape and holding a pumice stone.\nSOLDIERS / CROWD: Frightened Roman families stumbling over fallen debris, covering their mouths with damp cloths.\nSTYLE & SETTING: High-contrast cinematic lighting, 79 AD Pompeii, ash-covered stone pavements, glowing embers in the air, gritty textures, 9:16 vertical.\nSCENE: Start with a medium shot of the character dodging falling roof tiles. Cut to a wide shot of a crumbling stone archway blocking the main road. Cut to a close-up of the character's tense face as he looks up at the roaring volcano. End with: No text, no subtitles, no watermark.",
+    "Use the uploaded image as the reference for the main character, keeping his exact face, features, modern navy-blue hooded jacket with gold lines and gold arch symbol on the sleeve, dark modern trousers, and modern sneakers. Vertical 9:16 video, 10 seconds.\nCHARACTER: A young man in his early 20s, short black hair, light brown skin, clean-shaven, athletic build, wearing his modern outfit with a dusty woolen toga drape and clutching a pumice stone.\nSOLDIERS / CROWD: Desperate townspeople abandoning their carts as thick black smoke rolls through the plazas.\nSTYLE & SETTING: Fiery orange and ash-grey lighting, 79 AD Pompeii, burning timbers, heavy atmospheric smoke, gritty textures, 9:16 vertical.\nSCENE: Start with a medium shot of the character stumbling against a crumbling stucco wall. Cut to a wide shot of glowing pyroclastic surges glowing intensely in the distance. Cut to a close-up of the rough pumice stone gripped tightly in his palm. End with: No text, no subtitles, no watermark.",
+    "Use the uploaded image as the reference for the main character, keeping his exact face, features, modern navy-blue hooded jacket with gold lines and gold arch symbol on the sleeve, dark modern trousers, and modern sneakers. Vertical 9:16 video, 10 seconds.\nCHARACTER: A young man in his early 20s, short black hair, light brown skin, clean-shaven, athletic build, wearing his modern outfit with a dusty woolen toga drape and holding a pumice stone.\nSOLDIERS / CROWD: Deserted, ash-choked streets with flickering oil lamps abandoned in the darkness.\nSTYLE & SETTING: Low-key apocalyptic lighting, 79 AD Pompeii, heavy falling ash, deep shadows, gritty textures, 9:16 vertical.\nSCENE: Start with a medium shot facing the character as he hesitates at a crossroads. Cut to a wide shot of dark volcanic clouds swallowing the cityscape. Cut to a close-up of the character looking directly forward with a challenging expression. End with: No text, no subtitles, no watermark."
+  ],
+  "youtube_metadata": {
+    "title": "Trapped in Pompeii 79 AD. Would You Run or Hide?",
+    "description": "The sky turns black and Mount Vesuvius erupts. You are trapped in Pompeii. #Pompeii #History #TimeTravel #POV #Shorts",
+    "best_upload_window_ist": "6:30 PM - 8:30 PM"
+  },
+  "chosen_idea": {
+    "story_type": "disaster or survival",
+    "era": "Roman Empire, 79 AD",
+    "location": "Pompeii, Italy",
+    "role": "Citizen Trapped in Falling Ash",
+    "first_line": "The sky turns black and the ground shakes.",
+    "key_object": "Rootile stone",
+    "choice": [
+      "RUN",
+      "HIDE"
+    ],
+    "why_it_works": "Fulfills the need for a non-battle survival scenario that hooks viewers instantly without relying on opening dates."
+  }
+}
